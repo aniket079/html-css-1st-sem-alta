@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Practice: Text, Backgrounds & Borders</title>
+
+    <style>
+        /* 1. Global Page Styles & Background */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #334155; /* Slate gray text color */
+
+            /* Background Properties */
+            background-color: #0f172a; /* Fallback dark background */
+            background-image: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            background-attachment: fixed;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* 2. Main Profile Card Container */
+        .profile-card {
+            width: 100%;
+            max-width: 420px;
+            background-color: #ffffff;
+
+            /* Border and Border Radius */
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+
+            /* Clipping children to match rounded corners */
+            overflow: hidden;
+
+            /* Box Shadow for depth */
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        /* 3. Banner Section with Background Gradient */
+        .card-banner {
+            height: 120px;
+            background-image: linear-gradient(to right, #2563eb, #1d4ed8);
+            border-bottom: 3px solid #2563eb; /* Accent border bottom */
+        }
+
+        /* 4. Card Content Body */
+        .card-body {
+            padding: 24px;
+            text-align: center;
+        }
+
+        /* 5. Circular Avatar Frame with Border */
+        .avatar-placeholder {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%; /* Perfect Circle */
+            border: 4px solid #ffffff;
+            margin: -65px auto 0 auto; /* Overlaps top banner */
+            background-color: #2563eb;
+            color: #ffffff;
+            font-size: 2rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* 6. Typography Styling */
+        .user-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-top: 12px;
+            letter-spacing: -0.02em;
+        }
+
+        .user-title {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: #2563eb; /* Royal blue */
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 16px;
+        }
+
+        .user-bio {
+            font-size: 0.95rem;
+            color: #64748b;
+            line-height: 1.5;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        /* 7. Action Button with Border, Radius, & Focus Outline */
+        .btn-follow {
+            display: inline-block;
+            width: 100%;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #ffffff;
+            background-color: #2563eb;
+
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-follow:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Accessible Focus Outline */
+        .btn-follow:focus-visible {
+            outline: 3px solid #60a5fa;
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Profile Card Component -->
+    <article class="profile-card">
+        <!-- Banner Header -->
+        <div class="card-banner"></div>
+
+        <!-- Main Body -->
+        <div class="card-body">
+            <!-- Circular Avatar Placeholder -->
+            <div class="avatar-placeholder">SJ</div>
+
+            <!-- Name and Title -->
+            <h1 class="user-name">Sarah Jenkins</h1>
+            <p class="user-title">Senior UI/UX Engineer</p>
+
+            <!-- Bio Paragraph -->
+            <p class="user-bio">
+                Passionate about web accessibility, clean CSS architecture, and building responsive digital products for modern browsers.
+            </p>
+
+            <!-- Action Button -->
+            <button class="btn-follow" type="button">Connect Profile</button>
+        </div>
+    </article>
+
+</body>
+</html>
